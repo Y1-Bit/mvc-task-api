@@ -1,0 +1,7 @@
+[project]
+name = "mvc-task-api"
+version = "0.1.0"
+description = "A teaching example of the MVC pattern: a JSON API built only with the Python standard library."
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = []
